@@ -1,4 +1,4 @@
-# Movies Player
+# Video Player
 
 Interface web simples para assistir vídeos locais no navegador.
 
@@ -11,7 +11,6 @@ Interface web simples para assistir vídeos locais no navegador.
 ### 1. Instalar dependências (apenas na primeira vez)
 
 ```bash
-cd /home/victor/movies
 npm install
 ```
 
